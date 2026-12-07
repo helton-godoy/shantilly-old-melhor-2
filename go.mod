@@ -9,16 +9,16 @@ go 1.24.2
 // Adicione aqui as dependências que você precisa, por exemplo:
 require (
 	github.com/76creates/stickers v1.5.0
-	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/glamour v1.0.0
-	github.com/charmbracelet/lipgloss v1.1.1-0.20250404203927-76690c660834
+	github.com/charmbracelet/bubbletea v1.3.11
+	github.com/charmbracelet/glamour v1.0.1
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/sahilm/fuzzy v0.1.1 // indirect
 	github.com/spf13/cobra v1.10.2
 )
 
 require (
-	github.com/charmbracelet/bubbles v1.0.0
-	github.com/charmbracelet/huh v1.0.0
+	github.com/charmbracelet/bubbles v1.0.1
+	github.com/charmbracelet/huh v1.0.1
 	github.com/treilik/bubbleboxer v0.2.0
 	gopkg.in/yaml.v3 v3.0.1
 )
